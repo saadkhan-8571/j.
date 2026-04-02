@@ -1,0 +1,357 @@
+body{
+    margin: 0%;
+}
+.parent{
+    width: 100%;
+    display: flex;
+    position:relative;
+    flex-direction: row;
+    align-content: space-evenly;
+    background-color: rgb(241, 235, 235);
+}
+.pra{
+    background-color: black;
+}
+.heed{
+    position: sticky;
+    z-index: 1;
+    top:0;
+}
+header{
+    width: 100%;
+    
+}
+body{
+  margin:0;
+}
+.shop{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-self: center;
+    align-content: center;
+    position:absolute;
+    bottom:-20px;
+    left:50%;
+    transform:translateX(-50%);
+}
+.video-slider{
+  width:auto;
+  height:100vh;
+  overflow:hidden;
+  position:relative;
+}
+.infobtn{
+    margin-top: -200;
+    color: aliceblue;
+    padding: 5px 20px;
+    margin: 20px;
+    border: 2px  rgb(250, 249, 247) solid;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.slides{
+  display:flex;
+  height:100%;
+  transition:transform 0.5s ease;
+}
+
+.slide{
+  min-width:100%;
+  height:100%;
+}
+
+.slide video{
+  width:auto;
+  height:100%;
+  object-fit:cover;
+}
+#hid{
+   display: flex;
+   flex-direction: row;
+}
+.shop-section{
+    color-scheme: light;
+    color: #303030;
+    font-style: inherit;
+    font-weight: 400;
+    line-height: 1.42857143;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    font-family: 'Roboto Condensed', sans-serif;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    display: flex;
+    align-items: center;
+    margin: 1px 0 1px 0;
+    padding: 0;
+    gap: 0;
+    justify-content: space-around;
+}
+#shp{
+        letter-spacing: 1px;
+    font-family: 'Chronicle-Display-Semibold', sans-serif !important;
+    font-size: 40px !important;
+    color: #000000;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.6;
+    text-transform: inherit !important;
+    scrollbar-width: thin;
+    font-style: inherit;
+    margin-top: 2.5rem;
+    margin-bottom: 2rem;
+    box-sizing: border-box;
+    color-scheme: light;
+}
+.buttons{
+    color-scheme: light;
+    color: #303030;
+    font-style: inherit;
+    font-weight: 400;
+    line-height: 1.42857143;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    font-family: 'Roboto Condensed', sans-serif;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    display: flex;
+    gap: 15px;
+}
+.botn{
+    color-scheme: light;
+    font-style: inherit;
+    font-weight: 400;
+    line-height: 1.42857143;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    outline: none;
+    border: 2px solid black;
+    border-radius: 30px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    background-color: #000000;
+    color: #ffffff;
+    letter-spacing: 0.55px;
+    font-family: 'AkkuratPro-Regular', sans-serif !important;
+    min-width: 160px;
+    text-align: center;
+    padding: 11px 16px;
+}
+h2{
+       font-weight: 100;
+       margin-top: 0px;
+       margin-bottom: 0px;
+}
+.parent1{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-content: space-between;
+    position: relative;
+    flex-wrap:inherit;
+    align-content: flex-end;
+    
+}
+img{
+    color: aliceblue;
+}
+a{
+    text-decoration: none;
+    color: rgb(77, 76, 76);
+    font-size: small;
+}
+#child1{
+    margin: 10px 20px 0px 30px;
+    font-size: small;
+    color: rgb(83, 81, 81);
+}
+.pre{
+    font-size: small;
+    justify-content: end;
+    margin-right: 50px;
+    margin-top: 0px;
+}
+#pra{
+    margin-top: 10px;
+    margin-left: 20px;
+    color: goldenrod;
+}
+#curancy{
+    background-color: black;
+    color: aliceblue;
+}
+.pk{
+    color: aliceblue;
+     margin: 9px 6px 0px 0px;
+     padding-right: 50px;
+    font-size:large ;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.logo{
+    padding-left: 250px;
+}
+#flag{
+    margin-top: 12px;
+    padding-right: 10px;
+}
+.cre{
+    color: aliceblue;
+    padding-right: 20px;
+}
+.hed{
+    padding-left: 30px;
+}
+.navbar{
+    background-color: black;
+    position: sticky;
+    width: 100%;
+    padding: 20px 0px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    align-content: space-around;
+    position: relative;
+    justify-content: center;
+}
+#nav{
+    color: rgb(252, 251, 251);
+    padding-right: 20px;
+    font-size: smaller;
+}
+#kid{
+    margin-left: 20px;
+    margin-top: 30px;
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(166, 167, 168);
+}
+.k1{
+    margin-left: 20px;
+    margin-top: 30px;
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+}
+#op{
+    margin-left: 20px;
+    font-size: larger;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.fot{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0px;
+    padding-top: 60px;
+    position: relative;
+    height: 300px;
+    width: 100%;
+    background-color: black;
+   
+}
+#fot1{
+    color: aliceblue;
+    width: 30%;
+}
+.foot1{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 150px;
+    align-content: center;
+    justify-content: center;
+}
+.help{
+    display:inline;
+    margin-right: 200px;
+}
+.cat{
+    font-size: x-large;
+    font-weight: 300;
+}
+#help{
+    margin-top: 20px;
+}
+
+.contentbox1 {
+    display: flex;
+    width: 100%;   
+    height: 650px;
+    overflow-x: auto;   /* Parent par scrollbar*/
+    overflow-y: hidden;
+    /* gap: 15px;              */
+    padding: 10px;
+    background-color: #f4e6d9;
+ 
+
+}
+
+.boxes {
+    flex: 0 0 calc(30% - 20px);  /* Ek waqt mein sirf 3 boxes gaps k ilawah */
+    height: 600px;
+    width: 200px;
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+}
+
+.contentimgs{
+  height: 466px;
+  width: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+h3{
+  display: flex;
+  flex-direction: column;
+  font-size: 25px;
+}
+
+
+.box{
+  margin-left: 10px;
+}
+.mainbox{
+  margin: 100px 50px 100px 50px;
+}
+.women{    
+    color-scheme: light;
+    color: #303030;
+    font-style: inherit;
+    font-weight: 400;
+    line-height: 1.42857143;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    font-family: 'Roboto Condensed', sans-serif;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    justify-content: space-between;
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 10px;
+    scroll-snap-type: x mandatory;
+}
+.item{    
+    color-scheme: light;
+    color: #303030;
+    font-style: inherit;
+    font-weight: 400;
+    line-height: 1.42857143;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    font-family: 'Roboto Condensed', sans-serif;
+    white-space: nowrap;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    text-align: center;
+}
